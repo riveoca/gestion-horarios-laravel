@@ -19,7 +19,7 @@
             </div>
 
             <div class="col-md-6 mb-3">
-                <label class="form-label">Nombre</label>
+                <label class="form-label">Contraseña</label>
                 <input type="password" name="clave" class="form-control" placeholder="pasword">
             </div>
 
@@ -29,7 +29,7 @@
 
             <button type="submit" class="btn border rounded bg-light me-2">crear</button>
 
-            <a href="/" class="btn border rounded bg-light">
+            <a href="/login" class="btn border rounded bg-light">
                 Iniciar Sesion
             </a>
 
