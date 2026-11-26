@@ -2,6 +2,11 @@
 
 **Español** · [English](README.en.md)
 
+[![CI](https://github.com/riveoca/gestion-horarios-laravel/actions/workflows/ci.yml/badge.svg)](https://github.com/riveoca/gestion-horarios-laravel/actions/workflows/ci.yml)
+![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel&logoColor=white)
+[![Licencia: MIT](https://img.shields.io/badge/Licencia-MIT-green.svg)](LICENSE)
+
 Aplicación web en Laravel para gestionar usuarios, horarios y días festivos colombianos, con calendario interactivo, roles y permisos, e importación y exportación de horarios en CSV.
 
 ## Características
@@ -25,8 +30,8 @@ Aplicación web en Laravel para gestionar usuarios, horarios y días festivos co
 ## Instalación
 
 ```bash
-git clone https://github.com/riveoca/proyecto_practicas_laravel.git
-cd proyecto_practicas_laravel
+git clone https://github.com/riveoca/gestion-horarios-laravel.git
+cd gestion-horarios-laravel
 composer install
 npm install
 cp .env.example .env

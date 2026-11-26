@@ -2,6 +2,11 @@
 
 [Español](README.md) · **English**
 
+[![CI](https://github.com/riveoca/gestion-horarios-laravel/actions/workflows/ci.yml/badge.svg)](https://github.com/riveoca/gestion-horarios-laravel/actions/workflows/ci.yml)
+![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 Laravel web application to manage users, schedules and Colombian public holidays, with an interactive calendar, roles and permissions, and CSV import and export of schedules.
 
 ## Features
@@ -25,8 +30,8 @@ Laravel web application to manage users, schedules and Colombian public holidays
 ## Installation
 
 ```bash
-git clone https://github.com/riveoca/proyecto_practicas_laravel.git
-cd proyecto_practicas_laravel
+git clone https://github.com/riveoca/gestion-horarios-laravel.git
+cd gestion-horarios-laravel
 composer install
 npm install
 cp .env.example .env
