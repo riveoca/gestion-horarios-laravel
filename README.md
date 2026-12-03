@@ -3,6 +3,7 @@
 **Español** · [English](README.en.md)
 
 [![CI](https://github.com/riveoca/gestion-horarios-laravel/actions/workflows/ci.yml/badge.svg)](https://github.com/riveoca/gestion-horarios-laravel/actions/workflows/ci.yml)
+[![Versión](https://img.shields.io/github/v/release/riveoca/gestion-horarios-laravel?label=versión)](https://github.com/riveoca/gestion-horarios-laravel/releases)
 ![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel&logoColor=white)
 [![Licencia: MIT](https://img.shields.io/badge/Licencia-MIT-green.svg)](LICENSE)
