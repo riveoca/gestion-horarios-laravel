@@ -21,6 +21,12 @@ Aplicación web en Laravel para gestionar usuarios, horarios y días festivos co
 - **API REST con JWT:** inicio de sesión y consulta de usuarios y horarios, con permisos por token.
 - **Chat con IA:** endpoint que reenvía mensajes y audio a un servicio de IA externo.
 
+![Calendario de horarios del mes con los turnos de cada usuario](docs/img/calendario.png)
+
+![Gestión de roles con sus permisos](docs/img/roles.png)
+
+*Capturas con los datos de ejemplo de `php artisan migrate --seed`.*
+
 ## Tecnologías
 
 - **Backend:** Laravel 12, PHP 8.2+, JWT (`php-open-source-saver/jwt-auth`)
@@ -37,10 +43,14 @@ composer install
 npm install
 cp .env.example .env
 php artisan key:generate
-php artisan migrate
+touch database/database.sqlite
+php artisan migrate --seed
 npm run build
 php artisan serve
 ```
+
+Entra con el usuario `admin` y la clave `admin123`. Son datos de ejemplo de `database/seeders/DemoSeeder.php`,
+junto con dos usuarios más y sus horarios del mes actual.
 
 ### Con Docker
 
@@ -49,6 +59,14 @@ docker compose up -d --build
 ```
 
 La aplicación queda en `http://localhost:8003`.
+
+### En GitHub Codespaces
+
+Abre el proyecto en el navegador con todo instalado, sin configurar nada en tu equipo:
+
+[![Abrir en GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/riveoca/gestion-horarios-laravel?quickstart=1)
+
+Al crearse instala las dependencias, compila los estilos, crea la base de datos con los datos de ejemplo y abre la app en el puerto 8000. Entra con `admin` / `admin123`.
 
 ## Uso
 

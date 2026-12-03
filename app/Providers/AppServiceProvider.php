@@ -6,6 +6,7 @@ use Illuminate\Support\ServiceProvider;
 use Illuminate\Support\Facades\View;
 use App\Models\Usuarios;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Http\Middleware\TrustProxies;
 
 /**
  * Proveedor de servicios de la aplicación.
@@ -33,6 +34,11 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        // En GitHub Codespaces la app va detrás de un proxy HTTPS (ver .devcontainer/preparar.sh).
+        if (env('CODESPACES')) {
+            TrustProxies::at('*');
+        }
+
         View::composer('*', function ($view) {
             $currentUser = session()->has('id') ? Usuarios::with('roles.permisos')->find(session('id')) : null;
             $roleName = null;

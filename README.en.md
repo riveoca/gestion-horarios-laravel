@@ -21,6 +21,12 @@ Laravel web application to manage users, schedules and Colombian public holidays
 - **REST API with JWT:** login and access to users and schedules, with per-token permissions.
 - **AI chat:** endpoint that forwards messages and audio to an external AI service.
 
+![Monthly schedule calendar with each user's shifts](docs/img/calendario.png)
+
+![Role management with their permissions](docs/img/roles.png)
+
+*Screenshots with the sample data from `php artisan migrate --seed`.*
+
 ## Tech stack
 
 - **Backend:** Laravel 12, PHP 8.2+, JWT (`php-open-source-saver/jwt-auth`)
@@ -37,10 +43,14 @@ composer install
 npm install
 cp .env.example .env
 php artisan key:generate
-php artisan migrate
+touch database/database.sqlite
+php artisan migrate --seed
 npm run build
 php artisan serve
 ```
+
+Log in with user `admin` and password `admin123`. They are sample data from `database/seeders/DemoSeeder.php`,
+along with two more users and their schedules for the current month.
 
 ### With Docker
 
@@ -49,6 +59,14 @@ docker compose up -d --build
 ```
 
 The app runs at `http://localhost:8003`.
+
+### In GitHub Codespaces
+
+Open the project in the browser with everything installed, no local setup needed:
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/riveoca/gestion-horarios-laravel?quickstart=1)
+
+On creation it installs the dependencies, builds the assets, creates the database with the sample data and opens the app on port 8000. Log in with `admin` / `admin123`.
 
 ## Usage
 

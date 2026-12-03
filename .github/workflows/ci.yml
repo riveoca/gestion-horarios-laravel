@@ -26,5 +26,5 @@ jobs:
           php artisan key:generate
       - name: Revisar sintaxis PHP
         run: find app config routes database -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null
-      - name: Pruebas unitarias
-        run: php artisan test --testsuite=Unit
+      - name: Pruebas
+        run: php artisan test
