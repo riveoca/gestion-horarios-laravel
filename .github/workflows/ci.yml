@@ -2,7 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches:
+      - "**"
+      - "!dependabot/**" # estas ramas ya se prueban en su pull request
   pull_request:
 
 permissions:
